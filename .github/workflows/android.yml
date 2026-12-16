@@ -1,7 +1,7 @@
 name: Native Android
 on:
   push:
-    branches: [main]
+    branches: [zoneedit]
   pull_request:
 jobs:
   native-apk:
